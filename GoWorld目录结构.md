@@ -1,4 +1,4 @@
-* github.com/xiaonanln/goworld
+* **github.com/xiaonanln/goworld: goworld模块，把引擎内部的接口暴露给开发者**
   * components: *包含goworld服务器的三个核心模块：分发器、网关服务器、逻辑服务器*
     * **dispatcher: 中心分发器程序，可编译运行**
     * **gate: 网关服务器程序，可编译运行**
@@ -8,7 +8,6 @@
     * test_game: **测试用的逻辑服务器程序，可编译运行**
     * test_client **测试用的客户端程序，可编译运行**
   * engine *引擎实现*
-    * **goworld.go: goworld模块，把引擎内部的接口暴露给开发者**
     * common: 引擎一些通用逻辑
     * config: 配置文件读取（goworld.ini）
     * consts: 引擎用到的一些常量
