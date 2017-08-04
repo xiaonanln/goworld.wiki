@@ -7,6 +7,8 @@
   * examples 
     * test_game: **测试用的逻辑服务器程序，可编译运行**
     * test_client **测试用的客户端程序，可编译运行**
+  * clientlibs
+    * **cocos2dx-js: Cocos2d-x上可用的Javascript组件（开发中...）**
   * engine *引擎实现*
     * common: 引擎一些通用逻辑
     * config: 配置文件读取（goworld.ini）
