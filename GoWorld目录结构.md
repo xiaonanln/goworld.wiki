@@ -7,7 +7,7 @@
   * examples 
     * test_game: **性能测试用的逻辑服务器程序，可编译运行**
     * test_client: **性能测试用的客户端程序，可编译运行**
-    * **chatroom_demo: 聊天室Demo的逻辑服务端程序，Demo地址：[http://goworldgs.com/chatclient/](http://goworldgs.com/chatclient/)**
+    * **chatroom_demo: 聊天室Demo的逻辑服务端程序，Demo地址：[http://goworldgs.com/chatclient/](http://goworldgs.com/chatclient/) ，客户端代码：[github.com/xiaonanln/goworld-chatroom-demo-client](https://github.com/xiaonanln/goworld-chatroom-demo-client)**
   * engine *引擎实现*
     * common: 引擎一些通用逻辑
     * config: 配置文件读取（goworld.ini）
