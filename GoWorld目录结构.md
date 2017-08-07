@@ -5,8 +5,9 @@
     * **game: 逻辑服务器实现，不可编译运行**
     * binutil: 以上三部分所用到的一些共同逻辑
   * examples 
-    * test_game: **测试用的逻辑服务器程序，可编译运行**
-    * test_client **测试用的客户端程序，可编译运行**
+    * test_game: **性能测试用的逻辑服务器程序，可编译运行**
+    * test_client: **性能测试用的客户端程序，可编译运行**
+    * **chatroom_demo: 聊天室Demo的逻辑服务端程序，Demo地址：[http://goworldgs.com/chatclient/](http://goworldgs.com/chatclient/)**
   * engine *引擎实现*
     * common: 引擎一些通用逻辑
     * config: 配置文件读取（goworld.ini）
