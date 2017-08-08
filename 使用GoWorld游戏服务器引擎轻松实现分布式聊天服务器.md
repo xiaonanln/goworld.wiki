@@ -1,6 +1,4 @@
-# 使用GoWorld游戏服务器轻松开发分布式聊天服务器
-
-# GoWorld游戏服务器引擎
+# GoWorld游戏服务器引擎简介
 
 GoWorld是一款开源的分布式可扩展的游戏服务器引擎，使用Go语言（Golang）编写。它采用类似BigWorld的结构，使用了简化的场景-对象框架。以一个典型的MMORPG为例，每个服务器上会有多个场景，每个场景里可以包含多个对象，这些对象包括玩家、NPC、怪物等。GoWorld服务器可以将场景分配到在不同的进程甚至不同的机器上，从而使得游戏服务器的负载是可扩展的。
 > 开源分布式游戏服务器引擎：[https://github.com/xiaonanln/goworld](https://github.com/xiaonanln/goworld)，欢迎赏星，共同学习
@@ -288,4 +286,5 @@ nohup examples/chatroom_demo/chatroom_demo -gid 1 &
 
 
 > 开源分布式游戏服务器引擎：[https://github.com/xiaonanln/goworld](https://github.com/xiaonanln/goworld)，欢迎赏星，共同学习
+> 
 > 对Go语言服务端开发感兴趣的朋友欢迎加入QQ讨论群：[662182346](http://shang.qq.com/wpa/qunwpa?idkey=f2a99bd9bd9e6df3528174180aad753d05b372a8828e1b8e5c1ec5df42b301db)
