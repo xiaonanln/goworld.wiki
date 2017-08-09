@@ -3,12 +3,12 @@
     * **dispatcher: 中心分发器程序，可编译运行**
     * **gate: 网关服务器程序，可编译运行**
     * **game: 逻辑服务器实现，不可编译运行**
-    * binutil: 以上三部分所用到的一些共同逻辑
   * examples 
     * test_game: **性能测试用的逻辑服务器程序，可编译运行**
     * test_client: **性能测试用的客户端程序，可编译运行**
     * **chatroom_demo: 聊天室Demo的逻辑服务端程序，Demo地址：[http://goworldgs.com/chatclient/](http://goworldgs.com/chatclient/) ，客户端代码：[github.com/xiaonanln/goworld-chatroom-demo-client](https://github.com/xiaonanln/goworld-chatroom-demo-client)**
   * engine *引擎实现*
+    * binutil: 运行服务器程序的一些通用逻辑
     * common: 引擎一些通用逻辑
     * config: 配置文件读取（goworld.ini）
     * consts: 引擎用到的一些常量
