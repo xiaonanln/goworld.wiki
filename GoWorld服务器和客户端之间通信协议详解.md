@@ -52,7 +52,7 @@ We use real go code to show the format of each message.
 	packet.AppendArgs(args)
 ```
 ## Entity Attribute Updates
-### Notify MapAttr Change (Server -> Client)
+### Notify MapAttr Change By Key (Server -> Client)
 ```go
 	packet.AppendUint16(MT_NOTIFY_MAP_ATTR_CHANGE_ON_CLIENT)
 	packet.AppendUint16(gid)
@@ -61,4 +61,41 @@ We use real go code to show the format of each message.
 	packet.AppendData(path)  // path of the map attr
 	packet.AppendVarStr(key) // map attr key
 	packet.AppendData(val)   // map attr value
+```
+### Notify MapAttr Delete By Key (Server -> Client)
+```go
+	packet.AppendUint16(MT_NOTIFY_MAP_ATTR_DEL_ON_CLIENT)
+	packet.AppendUint16(gid)
+	packet.AppendClientID(clientid)
+	packet.AppendEntityID(entityid)
+	packet.AppendData(path)
+	packet.AppendVarStr(key)
+```
+### Notify ListAttr Set by Index (Server -> Client)
+```go
+	packet.AppendUint16(MT_NOTIFY_LIST_ATTR_CHANGE_ON_CLIENT)
+	packet.AppendUint16(gid)
+	packet.AppendClientID(clientid)
+	packet.AppendEntityID(entityid)
+	packet.AppendData(path)
+	packet.AppendUint32(index)
+	packet.AppendData(val)
+```
+### Notify ListAttr Append (Server -> Client)
+```go
+	packet.AppendUint16(MT_NOTIFY_LIST_ATTR_APPEND_ON_CLIENT)
+	packet.AppendUint16(gid)
+	packet.AppendClientID(clientid)
+	packet.AppendEntityID(entityid)
+	packet.AppendData(path)
+	packet.AppendData(val)
+```
+### Notify ListAttr Pop (Server -> Client)
+```go
+	packet := gwc.packetConn.NewPacket()
+	packet.AppendUint16(MT_NOTIFY_LIST_ATTR_POP_ON_CLIENT)
+	packet.AppendUint16(gid)
+	packet.AppendClientID(clientid)
+	packet.AppendEntityID(entityid)
+	packet.AppendData(path)
 ```
